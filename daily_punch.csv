@@ -4275,7 +4275,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-11,,Sunny Verma,Holiday
 2026-11-11,,Jayanthi Suvarna,Holiday
 2026-11-12,,Siddhant Dhargalkar,Not Punched In
-2026-11-12,,Shishir Jain,Leave
+2026-11-12,,Shishir Jain,WFH
 2026-11-12,,Poorvi Singh,Leave
 2026-11-12,,Nishant Dhargalkar,Not Punched In
 2026-11-12,,Rohan Gaikwad,Punched In
@@ -4304,7 +4304,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-12,,Sunny Verma,Leave
 2026-11-12,,Jayanthi Suvarna,Punched In
 2026-11-13,,Siddhant Dhargalkar,Not Punched In
-2026-11-13,,Shishir Jain,Leave
+2026-11-13,,Shishir Jain,WFH
 2026-11-13,,Poorvi Singh,Leave
 2026-11-13,,Nishant Dhargalkar,Not Punched In
 2026-11-13,,Rohan Gaikwad,Punched In
@@ -4333,7 +4333,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-13,,Sunny Verma,Leave
 2026-11-13,,Jayanthi Suvarna,Punched In
 2026-11-16,,Siddhant Dhargalkar,Not Punched In
-2026-11-16,,Shishir Jain,Leave
+2026-11-16,,Shishir Jain,WFH
 2026-11-16,,Poorvi Singh,Leave
 2026-11-16,,Nishant Dhargalkar,Not Punched In
 2026-11-16,,Rohan Gaikwad,Leave
@@ -4362,7 +4362,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-16,,Sunny Verma,Punched In
 2026-11-16,,Jayanthi Suvarna,Punched In
 2026-11-17,,Siddhant Dhargalkar,Not Punched In
-2026-11-17,,Shishir Jain,Leave
+2026-11-17,,Shishir Jain,WFH
 2026-11-17,,Poorvi Singh,WFH
 2026-11-17,,Nishant Dhargalkar,Not Punched In
 2026-11-17,,Rohan Gaikwad,Leave
@@ -4391,7 +4391,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-17,,Sunny Verma,Punched In
 2026-11-17,,Jayanthi Suvarna,Punched In
 2026-11-18,,Siddhant Dhargalkar,Not Punched In
-2026-11-18,,Shishir Jain,Leave
+2026-11-18,,Shishir Jain,WFH
 2026-11-18,,Poorvi Singh,Punched In
 2026-11-18,,Nishant Dhargalkar,Not Punched In
 2026-11-18,,Rohan Gaikwad,WFH
@@ -4419,4 +4419,4 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-11-18,,Srujan K,Punched In
 2026-11-18,,Sunny Verma,Punched In
 2026-11-18,,Jayanthi Suvarna,Punched In
-# exported: 2026-11-24 11:09:26
+# exported: 2026-12-02 11:44:16
