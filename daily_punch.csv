@@ -4777,7 +4777,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-07,,Manisha Negi,Punched In
 2026-12-07,,Neel Patel,Punched In
 2026-12-07,,Aayuti Honawar,Punched In
-2026-12-07,,Waghraj Patil,Not Punched In
+2026-12-07,,Waghraj Patil,Leave
 2026-12-07,,Gifta Muthuraj,Punched In
 2026-12-07,,Anish Salunkhe,Punched In
 2026-12-07,,Santosh Oza,Leave
@@ -4804,7 +4804,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-08,,Manisha Negi,Punched In
 2026-12-08,,Neel Patel,Punched In
 2026-12-08,,Aayuti Honawar,Punched In
-2026-12-08,,Waghraj Patil,Not Punched In
+2026-12-08,,Waghraj Patil,Half-day WFH
 2026-12-08,,Gifta Muthuraj,Punched In
 2026-12-08,,Anish Salunkhe,Punched In
 2026-12-08,,Santosh Oza,Not Punched In
@@ -4831,7 +4831,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-09,,Manisha Negi,Leave
 2026-12-09,,Neel Patel,Punched In
 2026-12-09,,Aayuti Honawar,Leave
-2026-12-09,,Waghraj Patil,Not Punched In
+2026-12-09,,Waghraj Patil,WFH
 2026-12-09,,Gifta Muthuraj,Punched In
 2026-12-09,,Anish Salunkhe,Punched In
 2026-12-09,,Santosh Oza,Onsite
@@ -4848,7 +4848,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-10,,Justin Pinto,Leave
 2026-12-10,,Bharat Goswami,Not Punched In
 2026-12-10,,Laxman Kandhukuri,Not Punched In
-2026-12-10,,Charlotte Crasto,Not Punched In
+2026-12-10,,Charlotte Crasto,WFH
 2026-12-10,,Sartik Sharma,Not Punched In
 2026-12-10,,Krishna Pratap,Not Punched In
 2026-12-10,,Abi Nandhan,Not Punched In
@@ -4858,7 +4858,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-10,,Manisha Negi,Not Punched In
 2026-12-10,,Neel Patel,Not Punched In
 2026-12-10,,Aayuti Honawar,Leave
-2026-12-10,,Waghraj Patil,Not Punched In
+2026-12-10,,Waghraj Patil,WFH
 2026-12-10,,Gifta Muthuraj,Not Punched In
 2026-12-10,,Anish Salunkhe,Not Punched In
 2026-12-10,,Santosh Oza,Punched In
@@ -4885,7 +4885,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-11,,Manisha Negi,Not Punched In
 2026-12-11,,Neel Patel,Not Punched In
 2026-12-11,,Aayuti Honawar,Leave
-2026-12-11,,Waghraj Patil,Not Punched In
+2026-12-11,,Waghraj Patil,WFH
 2026-12-11,,Gifta Muthuraj,Not Punched In
 2026-12-11,,Anish Salunkhe,Not Punched In
 2026-12-11,,Santosh Oza,Punched In
@@ -4912,7 +4912,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-14,,Manisha Negi,Not Punched In
 2026-12-14,,Neel Patel,Not Punched In
 2026-12-14,,Aayuti Honawar,Leave
-2026-12-14,,Waghraj Patil,Not Punched In
+2026-12-14,,Waghraj Patil,WFH
 2026-12-14,,Gifta Muthuraj,Not Punched In
 2026-12-14,,Anish Salunkhe,Not Punched In
 2026-12-14,,Santosh Oza,Not Punched In
@@ -4939,7 +4939,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-15,,Manisha Negi,Not Punched In
 2026-12-15,,Neel Patel,Not Punched In
 2026-12-15,,Aayuti Honawar,Leave
-2026-12-15,,Waghraj Patil,Not Punched In
+2026-12-15,,Waghraj Patil,WFH
 2026-12-15,,Gifta Muthuraj,Not Punched In
 2026-12-15,,Anish Salunkhe,Not Punched In
 2026-12-15,,Santosh Oza,Not Punched In
@@ -4966,7 +4966,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-16,,Manisha Negi,Not Punched In
 2026-12-16,,Neel Patel,Not Punched In
 2026-12-16,,Aayuti Honawar,Leave
-2026-12-16,,Waghraj Patil,Not Punched In
+2026-12-16,,Waghraj Patil,WFH
 2026-12-16,,Gifta Muthuraj,Not Punched In
 2026-12-16,,Anish Salunkhe,Not Punched In
 2026-12-16,,Santosh Oza,Not Punched In
@@ -5272,4 +5272,4 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-31,,Srujan K,Not Punched In
 2026-12-31,,Sunny Verma,Not Punched In
 2026-12-31,,Jayanthi Suvarna,Not Punched In
-# exported: 2026-12-09 11:49:23
+# exported: 2026-12-10 10:17:03
