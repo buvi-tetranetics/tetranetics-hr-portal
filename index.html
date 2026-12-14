@@ -321,6 +321,98 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 /* animations */
 @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes dot{0%,80%,100%{transform:scale(.8);opacity:.4}40%{transform:scale(1);opacity:1}}
+
+
+/* keep header pills on one line now that there are three */
+.nav-pill{white-space:nowrap;}
+@media(max-width:480px){
+  header{gap:10px;}
+  .nav-pills{gap:4px;}
+  .nav-pill{padding:7px 11px;font-size:12px;}
+  .logo-sub{display:none;}
+}
+/* ── Policy view ── */
+.pol-note{
+  display:flex;gap:10px;align-items:flex-start;
+  background:rgba(26,140,61,0.06);border:1px solid rgba(26,140,61,0.2);
+  border-radius:var(--r);padding:12px 16px;margin-bottom:16px;
+  font-size:13px;color:var(--text2);line-height:1.55;
+}
+.pol-note svg{flex-shrink:0;margin-top:2px;}
+.pol-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;}
+.pol-chip{
+  font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;
+  padding:6px 13px;border-radius:20px;cursor:pointer;
+  border:1px solid var(--border);background:var(--navy2);color:var(--text2);transition:all .2s;
+}
+.pol-chip:hover{color:var(--text);border-color:rgba(21,21,21,0.18);}
+.pol-sec{
+  background:var(--navy2);border:1px solid var(--border);border-radius:var(--r);
+  margin-bottom:10px;box-shadow:0 1px 2px rgba(21,21,21,0.04);scroll-margin-top:16px;
+}
+.pol-sec>summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;
+  padding:16px 18px;font-size:15px;font-weight:600;letter-spacing:-.01em;
+}
+.pol-sec>summary::-webkit-details-marker{display:none;}
+.pol-sec>summary .pol-ico{
+  width:30px;height:30px;border-radius:8px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(26,140,61,0.08);border:1px solid rgba(26,140,61,0.2);color:var(--teal);
+  font-family:'DM Mono',monospace;font-size:12px;font-weight:500;
+}
+.pol-sec>summary .pol-sub{display:block;font-size:12px;font-weight:400;color:var(--text3);margin-top:2px;letter-spacing:0;}
+.pol-sec>summary .pol-chev{margin-left:auto;transition:transform .25s;color:var(--text3);flex-shrink:0;}
+.pol-sec[open]>summary .pol-chev{transform:rotate(180deg);}
+.pol-body{padding:2px 18px 18px;font-size:13.5px;color:var(--text);line-height:1.6;}
+.pol-body h4{
+  font-size:11px;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--text3);margin:18px 0 8px;
+}
+.pol-body h4:first-child{margin-top:4px;}
+.pol-body p{color:var(--text2);margin-bottom:8px;}
+.pol-body ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:4px;}
+.pol-body li{position:relative;padding-left:18px;color:var(--text2);}
+.pol-body li::before{content:'';position:absolute;left:3px;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--teal);opacity:.55;}
+.pol-body li strong,.pol-body p strong{color:var(--text);font-weight:600;}
+.pol-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:var(--r2);margin:6px 0 10px;}
+.pol-table{width:100%;border-collapse:collapse;font-size:13px;min-width:460px;}
+.pol-table th{
+  text-align:left;font-size:11px;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.04em;
+  color:var(--text3);background:var(--card2);padding:9px 14px;border-bottom:1px solid var(--border);white-space:nowrap;
+}
+.pol-table td{padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text2);}
+.pol-table tr:last-child td{border-bottom:none;}
+.pol-table td:first-child{color:var(--text);font-weight:500;}
+.pol-tag{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:20px;white-space:nowrap;}
+.pol-tag.ok{color:var(--green);background:rgba(26,140,61,0.1);}
+.pol-tag.warn{color:var(--amber);background:rgba(184,115,12,0.1);}
+.pol-tag.bad{color:var(--rose);background:rgba(192,57,43,0.09);}
+.pol-tag.mute{color:var(--text2);background:var(--card2);}
+.pol-cycle{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px;}
+.pol-step{
+  min-width:64px;text-align:center;padding:8px 8px 7px;border-radius:var(--r2);
+  border:1px solid var(--border);background:var(--card);font-size:11px;color:var(--text3);line-height:1.35;
+}
+.pol-step b{display:block;font-size:15px;font-weight:600;color:var(--text);}
+.pol-step.hit{border-color:rgba(192,57,43,0.3);background:rgba(192,57,43,0.06);}
+.pol-step.hit b{color:var(--rose);}
+.pol-step.hit span{color:var(--rose);font-weight:600;}
+.pol-formula{
+  font-family:'DM Mono',monospace;font-size:12.5px;color:var(--text);
+  background:var(--card2);border:1px solid var(--border);border-radius:var(--r2);
+  padding:10px 14px;margin:6px 0 10px;line-height:1.7;overflow-x:auto;
+}
+.pol-callout{
+  border-left:3px solid var(--amber);background:rgba(184,115,12,0.06);
+  border-radius:0 var(--r2) var(--r2) 0;padding:10px 14px;margin:10px 0 2px;font-size:13px;color:var(--text2);
+}
+.pol-callout.green{border-left-color:var(--teal);background:rgba(26,140,61,0.06);}
+@media(max-width:640px){
+  .pol-sec>summary{padding:14px;font-size:14px;}
+  .pol-body{padding:2px 14px 16px;}
+  .pol-step{min-width:56px;}
+}
 </style>
 </head>
 <body>
@@ -347,6 +439,7 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
     <div class="nav-pills">
       <button class="nav-pill active" id="nav-leave" onclick="switchView('leave')">My leave</button>
       <button class="nav-pill" id="nav-holidays" onclick="switchView('holidays')">Holidays</button>
+      <button class="nav-pill" id="nav-policy" onclick="switchView('policy')">Policy</button>
       <button class="nav-pill" id="nav-attendance" onclick="switchView('attendance')" style="display:none">Attendance</button>
       <button class="nav-pill" id="nav-leavebal" onclick="switchView('leavebal')" style="display:none">Leave Balance</button>
     </div>
@@ -575,6 +668,281 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
       <div class="dash-sub">FY 2026–27 — common to all employees</div>
     </div>
     <div class="holiday-list" id="holiday-list"></div>
+  </div>
+
+  <!-- ── Policy view ── -->
+  <div id="policy-view" style="display:none">
+    <div class="dash-header">
+      <div class="dash-greeting">Attendance &amp; leave policy</div>
+      <div class="dash-sub">How shortfalls, leaves and WFH are worked out — FY 2026–27</div>
+    </div>
+
+    <div class="pol-note">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1A8C3D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4M8 4.9v.1"/></svg>
+      <div>This is a summary of how attendance and leave are calculated in this portal. If something here doesn't match what you see on your record, please reach out to HR.</div>
+    </div>
+
+    <div class="pol-chips">
+      <button class="pol-chip" onclick="polJump('pol-hours')">Working hours</button>
+      <button class="pol-chip" onclick="polJump('pol-daily')">Daily shortfalls</button>
+      <button class="pol-chip" onclick="polJump('pol-weekly')">Weekly shortfalls</button>
+      <button class="pol-chip" onclick="polJump('pol-exempt')">Exemptions</button>
+      <button class="pol-chip" onclick="polJump('pol-leaves')">Leaves</button>
+      <button class="pol-chip" onclick="polJump('pol-apply')">Applying for leave</button>
+      <button class="pol-chip" onclick="polJump('pol-compoff')">Comp-off</button>
+      <button class="pol-chip" onclick="polJump('pol-apply')">Applying for leave</button>
+      <button class="pol-chip" onclick="polJump('pol-compoff')">Comp-off</button>
+      <button class="pol-chip" onclick="polJump('pol-unplanned')">Unplanned leave</button>
+      <button class="pol-chip" onclick="polJump('pol-wfh')">Work from home</button>
+    </div>
+
+    <details class="pol-sec" id="pol-hours" open>
+      <summary><span class="pol-ico">H</span><span>Working hours<span class="pol-sub">Core hours and weekly requirement</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <ul>
+          <li><strong>Core hours:</strong> 11:00 AM – 6:00 PM, Monday to Friday. You are expected to be available and actively working during these hours unless your reporting manager has approved a different arrangement.</li>
+          <li><strong>Weekly target:</strong> 45 hours.</li>
+          <li><strong>Punch-in and punch-out</strong> are mandatory in the attendance management system.</li>
+          <li>Daily late-in / early-out and the weekly 45 hours are tracked <strong>separately</strong> — see the next two sections.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-daily" open>
+      <summary><span class="pol-ico">D</span><span>Daily shortfalls<span class="pol-sub">Late in / early out — and when it costs a leave</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <h4>What counts as a daily shortfall</h4>
+        <ul>
+          <li><strong>Late in:</strong> punching in after <strong>11:00 AM</strong> is 1 shortfall.</li>
+          <li><strong>Early out:</strong> punching out before <strong>6:00 PM</strong> is 1 shortfall.</li>
+          <li>A late punch-in and an early punch-out on the same day count as <strong>two separate shortfalls</strong>.</li>
+          <li>Only working days you were present are checked. Leave, holidays and weekly offs are not counted.</li>
+        </ul>
+        <h4>How shortfalls turn into a deduction</h4>
+        <div class="pol-cycle">
+          <div class="pol-step"><b>1</b>noted</div>
+          <div class="pol-step"><b>2</b>noted</div>
+          <div class="pol-step"><b>3</b>noted</div>
+          <div class="pol-step hit"><b>4</b><span>−1 day</span></div>
+          <div class="pol-step"><b>5</b>noted</div>
+          <div class="pol-step"><b>6</b>noted</div>
+          <div class="pol-step"><b>7</b>noted</div>
+          <div class="pol-step hit"><b>8</b><span>−1 day</span></div>
+        </div>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Shortfall count (same month)</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>1st, 2nd, 3rd</td><td><span class="pol-tag ok">Noted only</span> — no deduction</td></tr>
+            <tr><td>4th in the month</td><td><span class="pol-tag bad">1 full-day leave deducted</span></td></tr>
+            <tr><td>Every further 4th (8th, 12th …)</td><td><span class="pol-tag bad">1 full-day leave deducted</span> each time; management review possible</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li>The count <strong>resets at the start of every calendar month</strong>.</li>
+          <li>Approved partial-day arrangements, official travel and management-approved exceptions are not counted as shortfalls.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-weekly" open>
+      <summary><span class="pol-ico">W</span><span>Weekly shortfalls<span class="pol-sub">The 45-hour week and what happens when it is missed</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <h4>How your week is measured</h4>
+        <p>Your hours for the week (Monday–Friday) are compared with the 45-hour target.</p>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Weekly hours completed</th><th>Status</th><th>Impact on leaves</th></tr></thead>
+          <tbody>
+            <tr><td>44h 45m or more <span style="font-weight:400;color:var(--text3)">(up to 15 min short)</span></td><td><span class="pol-tag ok">Good</span></td><td>No action</td></tr>
+            <tr><td>42h 30m to under 44h 45m</td><td><span class="pol-tag warn">Leeway band</span></td><td>1st occurrence in the month is <strong>excused</strong>. The 2nd and every later one deducts <strong>half a day</strong> each time.</td></tr>
+            <tr><td>41h to under 42h 30m</td><td><span class="pol-tag bad">Half-day shortfall</span></td><td>Half-day leave deducted immediately</td></tr>
+            <tr><td>Under 41h</td><td><span class="pol-tag bad">Severe shortfall</span></td><td>Full-day leave deducted immediately</td></tr>
+          </tbody>
+        </table></div>
+        <h4>How it is applied</h4>
+        <ul>
+          <li>Weekly shortfalls are tracked <strong>separately</strong> from daily shortfalls. The two counts do not overlap — a daily shortfall never adds to the weekly count, and vice versa.</li>
+          <li>Weeks below 42h 30m are deducted immediately and <strong>do not use up</strong> the monthly leeway.</li>
+          <li>The leeway count <strong>resets at the start of every calendar month</strong>.</li>
+          <li>Your target goes down for days that aren't expected at the office: leave (a half-day counts as 4.5h), onsite days, public holidays and weekly offs. A week that falls across two months is assessed once, as a single week.</li>
+        </ul>
+        <div class="pol-callout green"><strong>Example:</strong> In a month an employee logs 44h 50m, 43h, 44h and 40h 30m. Week 1 is Good. Week 2 is the first leeway week — excused. Week 3 is the second leeway week — half a day deducted. Week 4 is under 41h — a full day deducted. Total for the month: <strong>1.5 days</strong>.</div>
+        <h4>Where deductions come from</h4>
+        <ul>
+          <li>Shortfall deductions are debited from your leave balance in the order <strong>Comp-off → CL → PL</strong>.</li>
+          <li>If your leave balance is used up, further shortfalls may result in a salary deduction (Loss of Pay).</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-exempt">
+      <summary><span class="pol-ico">E</span><span>Exemptions<span class="pol-sub">When a shortfall is waived — and where you can see why</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <ul>
+          <li>Approved partial-day arrangements, official travel and management-approved exceptions are <strong>not counted</strong> as shortfalls.</li>
+          <li>HR can <strong>exempt</strong> a specific day (daily shortfall) or a specific week (weekly shortfall) on that basis.</li>
+          <li>An exempted shortfall stays visible in your monthly breakdown, marked <strong>EXEMPTED</strong> together with the reason HR recorded, and <strong>no deduction</strong> is applied for it.</li>
+          <li>If you think a shortfall should be exempted, speak to HR — exemptions are applied by HR, not automatically.</li>
+        </ul>
+        <div class="pol-callout green">Look under <strong>My leave → a month → Weekly shortfalls / Daily shortfalls</strong> to see which items were exempted and why.</div>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-leaves">
+      <summary><span class="pol-ico">L</span><span>Leaves<span class="pol-sub">Entitlement, order of deduction, probation and year-end</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <h4>Entitlement</h4>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Leave type</th><th>Per year</th><th>Credited</th><th>For</th></tr></thead>
+          <tbody>
+            <tr><td>Casual Leave (CL)</td><td>12 days</td><td>1 day / month</td><td>Personal or family needs</td></tr>
+            <tr><td>Privilege / Paid Leave (PL)</td><td>12 days</td><td>1 day / month</td><td>Planned vacations, health or other personal needs</td></tr>
+            <tr><td>Total paid leaves</td><td>24 days</td><td>2 days / month</td><td>Financial year April – March</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li>The leave cycle renews on <strong>1 April</strong>. Leaves are credited monthly and are subject to reporting manager approval and business requirements.</li>
+          <li><strong>Casual leave:</strong> for personal matters, family obligations or other short needs. Apply in advance by mail to HR and your reporting manager.</li>
+          <li><strong>Privilege leave:</strong> for planned vacations, extended personal time or health-related absences. Apply in advance as per the notice rules. If you need it at short notice (for example, sudden illness), inform your reporting manager and HR before the working day starts.</li>
+        </ul>
+        <h4>Other leave</h4>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Leave type</th><th>Entitlement</th><th>Conditions</th></tr></thead>
+          <tbody>
+            <tr><td>Maternity</td><td>6 months, as per the Maternity Benefit Act</td><td>Female employees; documentation required</td></tr>
+            <tr><td>Paternity</td><td>5 working days</td><td>Within 30 days of the child's birth; inform HR in advance</td></tr>
+            <tr><td>Public holidays</td><td>As per the holiday calendar</td><td>See the Holidays tab</td></tr>
+            <tr><td>Comp-off</td><td>As earned</td><td>Working on a declared holiday or weekend — see Comp-off</td></tr>
+          </tbody>
+        </table></div>
+        <h4>Order in which leave is deducted</h4>
+        <p>Whenever leave is taken — applied for by you, or deducted for a shortfall — it comes out of your balances in this fixed order:</p>
+        <div class="pol-cycle">
+          <div class="pol-step"><b>1</b>Comp-off</div>
+          <div class="pol-step"><b>2</b>CL</div>
+          <div class="pol-step"><b>3</b>PL</div>
+          <div class="pol-step hit"><b>LOP</b><span>after all three</span></div>
+        </div>
+        <ul>
+          <li>Once all three balances are used up, any further leave is <strong>Loss of Pay (LOP)</strong>.</li>
+          <li>The order applies whatever leave type you mention in your application.</li>
+          <li><strong>Exception:</strong> unplanned leave or WFH without a genuine emergency is not debited from your balances — it is a pay deduction for the day (see Unplanned leave).</li>
+        </ul>
+        <div class="pol-callout green"><strong>Example:</strong> You have 1 comp-off, 2 CL and 6 PL and take 4 days of leave. The deduction is 1 comp-off + 2 CL + 1 PL, leaving 0 comp-off, 0 CL and 5 PL.</div>
+        <h4>How your balance is shown</h4>
+        <div class="pol-formula">Remaining = Total available − Leaves taken − Shortfall deductions + Comp-offs</div>
+        <ul>
+          <li>Leaves you have applied for in future months show as <strong>Applied ahead</strong> and aren't deducted until the days pass.</li>
+        </ul>
+        <h4>Leave during probation</h4>
+        <ul>
+          <li>You may take a maximum of <strong>1 day of leave per month</strong>.</li>
+          <li>Leave beyond this limit is a <strong>pay deduction for each excess day</strong>.</li>
+          <li>Unused leave carries to the next month — no leave in Month 1 means up to 2 days are available in Month 2.</li>
+          <li>On confirmation, any unused probation leave is added to your total leave balance.</li>
+          <li>Notice requirements, shortfall rules and unplanned leave rules all apply in full during probation.</li>
+        </ul>
+        <h4>Year-end: encashment and carry forward (31 March)</h4>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Option</th><th>Max encashable</th><th>Max carry forward</th><th>Lapses</th></tr></thead>
+          <tbody>
+            <tr><td>A — Full encashment</td><td>12 days</td><td>Nil</td><td>Leaves beyond 12</td></tr>
+            <tr><td>B — Partial encashment + carry forward</td><td>6 days</td><td>6 days</td><td>Leaves beyond 12</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li>Encashment is based on your last drawn basic salary.</li>
+          <li>Unused leave beyond the carry-forward eligibility lapses unless management approves otherwise. You are encouraged to use leave regularly through the year.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-apply">
+      <summary><span class="pol-ico">A</span><span>Applying for leave<span class="pol-sub">Notice needed and the approval process</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <h4>How much notice to give</h4>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Leave length</th><th>Notice needed</th><th>What to send</th></tr></thead>
+          <tbody>
+            <tr><td>1 day (casual / personal)</td><td>At least 1 working day</td><td>Mail to HR and your reporting manager</td></tr>
+            <tr><td>2–3 days</td><td>At least 3–5 working days</td><td>Mail to HR and manager, plus a handover plan</td></tr>
+            <tr><td>More than 3 days (long leave)</td><td>At least 2 weeks (14 calendar days)</td><td>Mail to HR and manager, a full handover document and manager sign-off</td></tr>
+          </tbody>
+        </table></div>
+        <p>Last-minute planned leave requests may be declined, depending on business requirements and team workload at the time.</p>
+        <h4>The process</h4>
+        <ul>
+          <li><strong>1.</strong> You apply by email to your reporting manager and HR.</li>
+          <li><strong>2.</strong> Your manager approves or declines within 1 working day.</li>
+          <li><strong>3.</strong> HR is notified of all approved leaves for the records.</li>
+          <li><strong>4.</strong> For leave longer than 1 day, you update task status and arrange a handover.</li>
+          <li><strong>5.</strong> On return, you confirm to your manager that you have resumed duties.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-compoff">
+      <summary><span class="pol-ico">C</span><span>Comp-off<span class="pol-sub">Working on a holiday or weekend</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <ul>
+          <li>Comp-off is earned when you work on a declared public holiday or a weekend <strong>at the explicit request of the organisation or your reporting manager</strong>.</li>
+          <li><strong>1 comp-off day</strong> for each full working day worked; a <strong>half-day</strong> if you work less than 5 hours.</li>
+          <li>Apply for it within <strong>60 days</strong> of the day it was earned — after that it may lapse unless approved.</li>
+          <li>Availing it is subject to manager approval and business requirements. Comp-offs are tracked separately and added to your total leave balance.</li>
+          <li>When you take leave, your comp-off balance is <strong>always used first</strong>, before CL and PL.</li>
+          <li>Keep your manager's confirmation of holiday work to support your comp-off request.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-unplanned">
+      <summary><span class="pol-ico">U</span><span>Unplanned leave<span class="pol-sub">Same-day absence, pay deduction and emergencies</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <p>Unplanned leave is any leave applied for on the same day without prior notice to your reporting manager, or any absence where nothing is communicated within a reasonable time. Genuine, documented emergencies are excluded.</p>
+        <p>It is different from a <strong>short-notice</strong> leave, where notice is given on the previous working day — those are generally accommodated depending on the reason and business context, though they are expected to be minimal.</p>
+        <div class="pol-callout"><strong>Breach of conduct:</strong> any unplanned leave, of any leave type, taken without prior intimation to your reporting manager and HR is considered a breach of conduct and may be addressed under the disciplinary process. Genuine emergencies are the only exception.</div>
+        <h4>Pay deduction for unplanned leave and WFH</h4>
+        <ul>
+          <li>Unplanned leave and WFH — informed on the same day or taken without prior approval — are not treated as routine leave or WFH days.</li>
+          <li>Except in genuine emergencies, with valid justification, they result in a <strong>pay deduction for the day</strong> instead of being marked as leave or WFH.</li>
+          <li>Genuine emergencies are handled with flexibility, but this needs timely communication with your reporting manager and HR.</li>
+        </ul>
+        <h4>If you are unexpectedly absent</h4>
+        <ul>
+          <li>Tell your reporting manager immediately on Teams or email.</li>
+          <li>Let teammates who are affected know; give a short reason and expected duration if known.</li>
+          <li>Leave a handover note or backup arrangement so no critical work is left unattended.</li>
+          <li>Inform HR on Teams or email the same day.</li>
+        </ul>
+        <h4>Genuine emergencies</h4>
+        <div class="pol-scroll"><table class="pol-table">
+          <thead><tr><th>Situation</th><th>How it is handled</th></tr></thead>
+          <tbody>
+            <tr><td>Medical emergency (self or immediate family)</td><td>Full flexibility — notify your manager as soon as possible</td></tr>
+            <tr><td>Death in the immediate family</td><td>Notice requirement relaxed, handled with sensitivity. Leave is debited in the usual order (Comp-off → CL → PL)</td></tr>
+            <tr><td>Accident or sudden illness</td><td>No documentation needed immediately; communicate when able</td></tr>
+            <tr><td>Any critical unforeseen situation</td><td>Case-by-case discussion with your manager and HR</td></tr>
+          </tbody>
+        </table></div>
+        <p>Documentation may be requested where appropriate, but is not mandatory immediately.</p>
+        <h4>If concerns arise</h4>
+        <p>Concerns are handled step by step, always trying to understand before escalating: first an informal one-to-one with your manager; for a repeated pattern across 2+ months, a formal discussion with HR; and if misuse continues, escalation under the company's disciplinary policy.</p>
+      </div>
+    </details>
+    <details class="pol-sec" id="pol-wfh">
+      <summary><span class="pol-ico">WFH</span><span>Work from home<span class="pol-sub">Office-first — the two permitted cases</span></span><svg class="pol-chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></summary>
+      <div class="pol-body">
+        <p>Tetranetics is an <strong>office-first</strong> organisation. Work from home is not a standard entitlement and is permitted only in the two cases below.</p>
+        <h4>1. Monthly women's leave (menstrual WFH)</h4>
+        <ul>
+          <li>Women employees may work from home <strong>1 day per month</strong> during their menstrual cycle.</li>
+          <li>Same-day intimation is accepted for this day, as long as your reporting manager and HR are informed on Teams or email <strong>before the working day starts</strong>.</li>
+          <li>Unused days do not carry forward to the next month.</li>
+        </ul>
+        <h4>2. Urgent requirement (exceptional cases)</h4>
+        <ul>
+          <li>Apart from the above, WFH is approved only for a genuine urgent requirement.</li>
+          <li>Approval is needed from <strong>at least two levels</strong> in the reporting hierarchy — for example your reporting manager and the next-level manager or department head — <strong>before</strong> the WFH day, with HR copied.</li>
+        </ul>
+        <h4>On WFH days</h4>
+        <ul>
+          <li>An approved WFH day is a <strong>working day, not leave</strong>. Core hours apply and you must be reachable on Teams, email and phone.</li>
+          <li>Unapproved or same-day WFH (other than the monthly women's WFH or a genuine emergency) is not treated as a WFH day and results in a <strong>pay deduction for the day</strong>.</li>
+        </ul>
+      </div>
+    </details>
   </div>
 
 </div>
@@ -1098,21 +1466,28 @@ function clearError() {
 let wasLoggedIn = false;
 
 function switchView(view) {
+  // Remember whether the dashboard was open BEFORE every view is hidden below,
+  // so returning to "My leave" from Holidays / Policy restores it.
+  if (document.getElementById('dash-view').style.display === 'block') wasLoggedIn = true;
   document.getElementById('nav-leave').classList.toggle('active', view === 'leave');
   document.getElementById('nav-holidays').classList.toggle('active', view === 'holidays');
+  document.getElementById('nav-policy').classList.toggle('active', view === 'policy');
   document.getElementById('nav-attendance').classList.toggle('active', view === 'attendance');
   document.getElementById('nav-leavebal').classList.toggle('active', view === 'leavebal');
 
   document.getElementById('holiday-view').style.display    = 'none';
+  document.getElementById('policy-view').style.display     = 'none';
   document.getElementById('attendance-view').style.display = 'none';
   document.getElementById('leavebal-view').style.display   = 'none';
   document.getElementById('login-view').style.display      = 'none';
   document.getElementById('dash-view').style.display       = 'none';
 
   if (view === 'holidays') {
-    wasLoggedIn = document.getElementById('dash-view').style.display === 'block';
     document.getElementById('holiday-view').style.display = 'block';
     loadHolidays();
+  } else if (view === 'policy') {
+    document.getElementById('policy-view').style.display = 'block';
+    window.scrollTo(0, 0);
   } else if (view === 'attendance') {
     document.getElementById('attendance-view').style.display = 'block';
     buildAttendanceDashboard();
@@ -1126,6 +1501,14 @@ function switchView(view) {
       document.getElementById('login-view').style.display = 'block';
     }
   }
+}
+
+// Policy view: open a section and scroll to it
+function polJump(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.open = true;
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 async function fetchHolidays() {
