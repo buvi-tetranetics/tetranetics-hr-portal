@@ -4807,7 +4807,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-08,,Waghraj Patil,Half-day WFH
 2026-12-08,,Gifta Muthuraj,Punched In
 2026-12-08,,Anish Salunkhe,Punched In
-2026-12-08,,Santosh Oza,Not Punched In
+2026-12-08,,Santosh Oza,Punched In
 2026-12-08,,Vaibhav Pawar,Punched In
 2026-12-08,,Gayatri Jadhav,Punched In
 2026-12-08,,Srujan K,Punched In
@@ -4840,436 +4840,58 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-09,,Srujan K,Punched In
 2026-12-09,,Sunny Verma,Punched In
 2026-12-09,,Jayanthi Suvarna,Punched In
-2026-12-10,,Shishir Jain,Not Punched In
-2026-12-10,,Poorvi Singh,Not Punched In
-2026-12-10,,Rohan Gaikwad,Not Punched In
-2026-12-10,,Seema Alam,Not Punched In
-2026-12-10,,Sumeet Jadhav,Not Punched In
+2026-12-10,,Shishir Jain,Punched In
+2026-12-10,,Poorvi Singh,Punched In
+2026-12-10,,Rohan Gaikwad,Punched In
+2026-12-10,,Seema Alam,Punched In
+2026-12-10,,Sumeet Jadhav,Punched In
 2026-12-10,,Justin Pinto,Leave
-2026-12-10,,Bharat Goswami,Not Punched In
-2026-12-10,,Laxman Kandhukuri,Not Punched In
+2026-12-10,,Bharat Goswami,Punched In
+2026-12-10,,Laxman Kandhukuri,Punched In
 2026-12-10,,Charlotte Crasto,WFH
-2026-12-10,,Sartik Sharma,Not Punched In
-2026-12-10,,Krishna Pratap,Not Punched In
-2026-12-10,,Abi Nandhan,Not Punched In
-2026-12-10,,Sai Srinivas Thutta,Not Punched In
-2026-12-10,,Sachin Alam,Not Punched In
-2026-12-10,,Harsh Prateek,Not Punched In
-2026-12-10,,Manisha Negi,Not Punched In
-2026-12-10,,Neel Patel,Not Punched In
+2026-12-10,,Sartik Sharma,Punched In
+2026-12-10,,Krishna Pratap,Punched In
+2026-12-10,,Abi Nandhan,Punched In
+2026-12-10,,Sai Srinivas Thutta,Punched In
+2026-12-10,,Sachin Alam,Punched In
+2026-12-10,,Harsh Prateek,Punched In
+2026-12-10,,Manisha Negi,Punched In
+2026-12-10,,Neel Patel,Punched In
 2026-12-10,,Aayuti Honawar,Leave
 2026-12-10,,Waghraj Patil,WFH
-2026-12-10,,Gifta Muthuraj,Not Punched In
-2026-12-10,,Anish Salunkhe,Not Punched In
+2026-12-10,,Gifta Muthuraj,Punched In
+2026-12-10,,Anish Salunkhe,Punched In
 2026-12-10,,Santosh Oza,Punched In
-2026-12-10,,Vaibhav Pawar,Not Punched In
-2026-12-10,,Gayatri Jadhav,Not Punched In
-2026-12-10,,Srujan K,Not Punched In
-2026-12-10,,Sunny Verma,Not Punched In
-2026-12-10,,Jayanthi Suvarna,Not Punched In
-2026-12-11,,Shishir Jain,Not Punched In
-2026-12-11,,Poorvi Singh,Not Punched In
-2026-12-11,,Rohan Gaikwad,Not Punched In
-2026-12-11,,Seema Alam,Not Punched In
-2026-12-11,,Sumeet Jadhav,Not Punched In
+2026-12-10,,Vaibhav Pawar,Punched In
+2026-12-10,,Gayatri Jadhav,Punched In
+2026-12-10,,Srujan K,Punched In
+2026-12-10,,Sunny Verma,Punched In
+2026-12-10,,Jayanthi Suvarna,Punched In
+2026-12-11,,Shishir Jain,Punched In
+2026-12-11,,Poorvi Singh,Punched In
+2026-12-11,,Rohan Gaikwad,Punched In
+2026-12-11,,Seema Alam,Punched In
+2026-12-11,,Sumeet Jadhav,Punched In
 2026-12-11,,Justin Pinto,Leave
-2026-12-11,,Bharat Goswami,Not Punched In
-2026-12-11,,Laxman Kandhukuri,Not Punched In
-2026-12-11,,Charlotte Crasto,Not Punched In
-2026-12-11,,Sartik Sharma,Not Punched In
-2026-12-11,,Krishna Pratap,Not Punched In
-2026-12-11,,Abi Nandhan,Not Punched In
-2026-12-11,,Sai Srinivas Thutta,Not Punched In
-2026-12-11,,Sachin Alam,Not Punched In
-2026-12-11,,Harsh Prateek,Not Punched In
-2026-12-11,,Manisha Negi,Not Punched In
-2026-12-11,,Neel Patel,Not Punched In
+2026-12-11,,Bharat Goswami,Punched In
+2026-12-11,,Laxman Kandhukuri,Punched In
+2026-12-11,,Charlotte Crasto,Punched In
+2026-12-11,,Sartik Sharma,Punched In
+2026-12-11,,Krishna Pratap,Punched In
+2026-12-11,,Abi Nandhan,Punched In
+2026-12-11,,Sai Srinivas Thutta,Punched In
+2026-12-11,,Sachin Alam,Punched In
+2026-12-11,,Harsh Prateek,Punched In
+2026-12-11,,Manisha Negi,Punched In
+2026-12-11,,Neel Patel,Punched In
 2026-12-11,,Aayuti Honawar,Leave
 2026-12-11,,Waghraj Patil,WFH
-2026-12-11,,Gifta Muthuraj,Not Punched In
-2026-12-11,,Anish Salunkhe,Not Punched In
+2026-12-11,,Gifta Muthuraj,Punched In
+2026-12-11,,Anish Salunkhe,Punched In
 2026-12-11,,Santosh Oza,Onsite
-2026-12-11,,Vaibhav Pawar,Not Punched In
-2026-12-11,,Gayatri Jadhav,Not Punched In
-2026-12-11,,Srujan K,Not Punched In
-2026-12-11,,Sunny Verma,Not Punched In
-2026-12-11,,Jayanthi Suvarna,Not Punched In
-2026-12-14,,Shishir Jain,Not Punched In
-2026-12-14,,Poorvi Singh,Not Punched In
-2026-12-14,,Rohan Gaikwad,Not Punched In
-2026-12-14,,Seema Alam,Not Punched In
-2026-12-14,,Sumeet Jadhav,Leave
-2026-12-14,,Justin Pinto,Leave
-2026-12-14,,Bharat Goswami,Not Punched In
-2026-12-14,,Laxman Kandhukuri,Not Punched In
-2026-12-14,,Charlotte Crasto,Leave
-2026-12-14,,Sartik Sharma,Not Punched In
-2026-12-14,,Krishna Pratap,Not Punched In
-2026-12-14,,Abi Nandhan,Not Punched In
-2026-12-14,,Sai Srinivas Thutta,Not Punched In
-2026-12-14,,Sachin Alam,Not Punched In
-2026-12-14,,Harsh Prateek,Not Punched In
-2026-12-14,,Manisha Negi,Not Punched In
-2026-12-14,,Neel Patel,Not Punched In
-2026-12-14,,Aayuti Honawar,Leave
-2026-12-14,,Waghraj Patil,WFH
-2026-12-14,,Gifta Muthuraj,Not Punched In
-2026-12-14,,Anish Salunkhe,Not Punched In
-2026-12-14,,Santosh Oza,Not Punched In
-2026-12-14,,Vaibhav Pawar,Not Punched In
-2026-12-14,,Gayatri Jadhav,Not Punched In
-2026-12-14,,Srujan K,Not Punched In
-2026-12-14,,Sunny Verma,Not Punched In
-2026-12-14,,Jayanthi Suvarna,Not Punched In
-2026-12-15,,Shishir Jain,Not Punched In
-2026-12-15,,Poorvi Singh,Not Punched In
-2026-12-15,,Rohan Gaikwad,Not Punched In
-2026-12-15,,Seema Alam,Not Punched In
-2026-12-15,,Sumeet Jadhav,Not Punched In
-2026-12-15,,Justin Pinto,Leave
-2026-12-15,,Bharat Goswami,Not Punched In
-2026-12-15,,Laxman Kandhukuri,Not Punched In
-2026-12-15,,Charlotte Crasto,Leave
-2026-12-15,,Sartik Sharma,Not Punched In
-2026-12-15,,Krishna Pratap,Not Punched In
-2026-12-15,,Abi Nandhan,Not Punched In
-2026-12-15,,Sai Srinivas Thutta,Not Punched In
-2026-12-15,,Sachin Alam,Not Punched In
-2026-12-15,,Harsh Prateek,Not Punched In
-2026-12-15,,Manisha Negi,Not Punched In
-2026-12-15,,Neel Patel,Not Punched In
-2026-12-15,,Aayuti Honawar,Leave
-2026-12-15,,Waghraj Patil,WFH
-2026-12-15,,Gifta Muthuraj,Not Punched In
-2026-12-15,,Anish Salunkhe,Not Punched In
-2026-12-15,,Santosh Oza,Not Punched In
-2026-12-15,,Vaibhav Pawar,Not Punched In
-2026-12-15,,Gayatri Jadhav,Not Punched In
-2026-12-15,,Srujan K,Not Punched In
-2026-12-15,,Sunny Verma,Not Punched In
-2026-12-15,,Jayanthi Suvarna,Not Punched In
-2026-12-16,,Shishir Jain,Not Punched In
-2026-12-16,,Poorvi Singh,Not Punched In
-2026-12-16,,Rohan Gaikwad,Not Punched In
-2026-12-16,,Seema Alam,Not Punched In
-2026-12-16,,Sumeet Jadhav,Not Punched In
-2026-12-16,,Justin Pinto,Not Punched In
-2026-12-16,,Bharat Goswami,Not Punched In
-2026-12-16,,Laxman Kandhukuri,Not Punched In
-2026-12-16,,Charlotte Crasto,Leave
-2026-12-16,,Sartik Sharma,Not Punched In
-2026-12-16,,Krishna Pratap,Not Punched In
-2026-12-16,,Abi Nandhan,Not Punched In
-2026-12-16,,Sai Srinivas Thutta,Not Punched In
-2026-12-16,,Sachin Alam,Not Punched In
-2026-12-16,,Harsh Prateek,Not Punched In
-2026-12-16,,Manisha Negi,Not Punched In
-2026-12-16,,Neel Patel,Not Punched In
-2026-12-16,,Aayuti Honawar,Leave
-2026-12-16,,Waghraj Patil,WFH
-2026-12-16,,Gifta Muthuraj,Not Punched In
-2026-12-16,,Anish Salunkhe,Not Punched In
-2026-12-16,,Santosh Oza,Not Punched In
-2026-12-16,,Vaibhav Pawar,Not Punched In
-2026-12-16,,Gayatri Jadhav,Not Punched In
-2026-12-16,,Srujan K,Not Punched In
-2026-12-16,,Sunny Verma,Not Punched In
-2026-12-16,,Jayanthi Suvarna,Not Punched In
-2026-12-17,,Shishir Jain,Not Punched In
-2026-12-17,,Poorvi Singh,Not Punched In
-2026-12-17,,Rohan Gaikwad,Not Punched In
-2026-12-17,,Seema Alam,Not Punched In
-2026-12-17,,Sumeet Jadhav,Not Punched In
-2026-12-17,,Justin Pinto,Not Punched In
-2026-12-17,,Bharat Goswami,Not Punched In
-2026-12-17,,Laxman Kandhukuri,Not Punched In
-2026-12-17,,Charlotte Crasto,Leave
-2026-12-17,,Sartik Sharma,Not Punched In
-2026-12-17,,Krishna Pratap,Not Punched In
-2026-12-17,,Abi Nandhan,Not Punched In
-2026-12-17,,Sai Srinivas Thutta,Not Punched In
-2026-12-17,,Sachin Alam,Not Punched In
-2026-12-17,,Harsh Prateek,Not Punched In
-2026-12-17,,Manisha Negi,Not Punched In
-2026-12-17,,Neel Patel,Not Punched In
-2026-12-17,,Aayuti Honawar,Leave
-2026-12-17,,Waghraj Patil,Not Punched In
-2026-12-17,,Gifta Muthuraj,Not Punched In
-2026-12-17,,Anish Salunkhe,Not Punched In
-2026-12-17,,Santosh Oza,Not Punched In
-2026-12-17,,Vaibhav Pawar,Not Punched In
-2026-12-17,,Gayatri Jadhav,Not Punched In
-2026-12-17,,Srujan K,Not Punched In
-2026-12-17,,Sunny Verma,Not Punched In
-2026-12-17,,Jayanthi Suvarna,Not Punched In
-2026-12-18,,Shishir Jain,Not Punched In
-2026-12-18,,Poorvi Singh,Not Punched In
-2026-12-18,,Rohan Gaikwad,Not Punched In
-2026-12-18,,Seema Alam,Not Punched In
-2026-12-18,,Sumeet Jadhav,Not Punched In
-2026-12-18,,Justin Pinto,Not Punched In
-2026-12-18,,Bharat Goswami,Not Punched In
-2026-12-18,,Laxman Kandhukuri,Not Punched In
-2026-12-18,,Charlotte Crasto,Leave
-2026-12-18,,Sartik Sharma,Not Punched In
-2026-12-18,,Krishna Pratap,Not Punched In
-2026-12-18,,Abi Nandhan,Not Punched In
-2026-12-18,,Sai Srinivas Thutta,Not Punched In
-2026-12-18,,Sachin Alam,Not Punched In
-2026-12-18,,Harsh Prateek,Not Punched In
-2026-12-18,,Manisha Negi,Not Punched In
-2026-12-18,,Neel Patel,Not Punched In
-2026-12-18,,Aayuti Honawar,Leave
-2026-12-18,,Waghraj Patil,Not Punched In
-2026-12-18,,Gifta Muthuraj,Not Punched In
-2026-12-18,,Anish Salunkhe,Not Punched In
-2026-12-18,,Santosh Oza,Not Punched In
-2026-12-18,,Vaibhav Pawar,Not Punched In
-2026-12-18,,Gayatri Jadhav,Not Punched In
-2026-12-18,,Srujan K,Not Punched In
-2026-12-18,,Sunny Verma,Not Punched In
-2026-12-18,,Jayanthi Suvarna,Not Punched In
-2026-12-21,,Shishir Jain,Not Punched In
-2026-12-21,,Poorvi Singh,Not Punched In
-2026-12-21,,Rohan Gaikwad,Not Punched In
-2026-12-21,,Seema Alam,Not Punched In
-2026-12-21,,Sumeet Jadhav,Not Punched In
-2026-12-21,,Justin Pinto,Not Punched In
-2026-12-21,,Bharat Goswami,Not Punched In
-2026-12-21,,Laxman Kandhukuri,Not Punched In
-2026-12-21,,Charlotte Crasto,Leave
-2026-12-21,,Sartik Sharma,Not Punched In
-2026-12-21,,Krishna Pratap,Not Punched In
-2026-12-21,,Abi Nandhan,Not Punched In
-2026-12-21,,Sai Srinivas Thutta,Not Punched In
-2026-12-21,,Sachin Alam,Not Punched In
-2026-12-21,,Harsh Prateek,Not Punched In
-2026-12-21,,Manisha Negi,Not Punched In
-2026-12-21,,Neel Patel,Not Punched In
-2026-12-21,,Aayuti Honawar,Not Punched In
-2026-12-21,,Waghraj Patil,Not Punched In
-2026-12-21,,Gifta Muthuraj,Not Punched In
-2026-12-21,,Anish Salunkhe,Not Punched In
-2026-12-21,,Santosh Oza,Not Punched In
-2026-12-21,,Vaibhav Pawar,Not Punched In
-2026-12-21,,Gayatri Jadhav,Not Punched In
-2026-12-21,,Srujan K,Not Punched In
-2026-12-21,,Sunny Verma,Not Punched In
-2026-12-21,,Jayanthi Suvarna,Not Punched In
-2026-12-22,,Shishir Jain,Not Punched In
-2026-12-22,,Poorvi Singh,Not Punched In
-2026-12-22,,Rohan Gaikwad,Not Punched In
-2026-12-22,,Seema Alam,Not Punched In
-2026-12-22,,Sumeet Jadhav,Not Punched In
-2026-12-22,,Justin Pinto,Not Punched In
-2026-12-22,,Bharat Goswami,Not Punched In
-2026-12-22,,Laxman Kandhukuri,Not Punched In
-2026-12-22,,Charlotte Crasto,Leave
-2026-12-22,,Sartik Sharma,Not Punched In
-2026-12-22,,Krishna Pratap,Not Punched In
-2026-12-22,,Abi Nandhan,Not Punched In
-2026-12-22,,Sai Srinivas Thutta,Not Punched In
-2026-12-22,,Sachin Alam,Not Punched In
-2026-12-22,,Harsh Prateek,Not Punched In
-2026-12-22,,Manisha Negi,Not Punched In
-2026-12-22,,Neel Patel,Not Punched In
-2026-12-22,,Aayuti Honawar,Not Punched In
-2026-12-22,,Waghraj Patil,Not Punched In
-2026-12-22,,Gifta Muthuraj,Not Punched In
-2026-12-22,,Anish Salunkhe,Not Punched In
-2026-12-22,,Santosh Oza,Not Punched In
-2026-12-22,,Vaibhav Pawar,Not Punched In
-2026-12-22,,Gayatri Jadhav,Not Punched In
-2026-12-22,,Srujan K,Not Punched In
-2026-12-22,,Sunny Verma,Not Punched In
-2026-12-22,,Jayanthi Suvarna,Not Punched In
-2026-12-23,,Shishir Jain,Not Punched In
-2026-12-23,,Poorvi Singh,Not Punched In
-2026-12-23,,Rohan Gaikwad,Not Punched In
-2026-12-23,,Seema Alam,Not Punched In
-2026-12-23,,Sumeet Jadhav,Not Punched In
-2026-12-23,,Justin Pinto,Not Punched In
-2026-12-23,,Bharat Goswami,Not Punched In
-2026-12-23,,Laxman Kandhukuri,Not Punched In
-2026-12-23,,Charlotte Crasto,Leave
-2026-12-23,,Sartik Sharma,Not Punched In
-2026-12-23,,Krishna Pratap,Not Punched In
-2026-12-23,,Abi Nandhan,Not Punched In
-2026-12-23,,Sai Srinivas Thutta,Not Punched In
-2026-12-23,,Sachin Alam,Not Punched In
-2026-12-23,,Harsh Prateek,Not Punched In
-2026-12-23,,Manisha Negi,Not Punched In
-2026-12-23,,Neel Patel,Not Punched In
-2026-12-23,,Aayuti Honawar,Not Punched In
-2026-12-23,,Waghraj Patil,Not Punched In
-2026-12-23,,Gifta Muthuraj,Not Punched In
-2026-12-23,,Anish Salunkhe,Not Punched In
-2026-12-23,,Santosh Oza,Not Punched In
-2026-12-23,,Vaibhav Pawar,Not Punched In
-2026-12-23,,Gayatri Jadhav,Not Punched In
-2026-12-23,,Srujan K,Not Punched In
-2026-12-23,,Sunny Verma,Not Punched In
-2026-12-23,,Jayanthi Suvarna,Not Punched In
-2026-12-24,,Shishir Jain,Not Punched In
-2026-12-24,,Poorvi Singh,Not Punched In
-2026-12-24,,Rohan Gaikwad,Not Punched In
-2026-12-24,,Seema Alam,Not Punched In
-2026-12-24,,Sumeet Jadhav,Not Punched In
-2026-12-24,,Justin Pinto,Leave
-2026-12-24,,Bharat Goswami,Not Punched In
-2026-12-24,,Laxman Kandhukuri,Not Punched In
-2026-12-24,,Charlotte Crasto,Leave
-2026-12-24,,Sartik Sharma,Not Punched In
-2026-12-24,,Krishna Pratap,Not Punched In
-2026-12-24,,Abi Nandhan,Not Punched In
-2026-12-24,,Sai Srinivas Thutta,Not Punched In
-2026-12-24,,Sachin Alam,Not Punched In
-2026-12-24,,Harsh Prateek,Not Punched In
-2026-12-24,,Manisha Negi,Not Punched In
-2026-12-24,,Neel Patel,Not Punched In
-2026-12-24,,Aayuti Honawar,Not Punched In
-2026-12-24,,Waghraj Patil,Not Punched In
-2026-12-24,,Gifta Muthuraj,Not Punched In
-2026-12-24,,Anish Salunkhe,Not Punched In
-2026-12-24,,Santosh Oza,Not Punched In
-2026-12-24,,Vaibhav Pawar,Not Punched In
-2026-12-24,,Gayatri Jadhav,Not Punched In
-2026-12-24,,Srujan K,Not Punched In
-2026-12-24,,Sunny Verma,Not Punched In
-2026-12-24,,Jayanthi Suvarna,Not Punched In
-2026-12-25,,Shishir Jain,Holiday
-2026-12-25,,Poorvi Singh,Holiday
-2026-12-25,,Rohan Gaikwad,Holiday
-2026-12-25,,Seema Alam,Holiday
-2026-12-25,,Sumeet Jadhav,Holiday
-2026-12-25,,Justin Pinto,Holiday
-2026-12-25,,Bharat Goswami,Holiday
-2026-12-25,,Laxman Kandhukuri,Holiday
-2026-12-25,,Charlotte Crasto,Holiday
-2026-12-25,,Sartik Sharma,Holiday
-2026-12-25,,Krishna Pratap,Holiday
-2026-12-25,,Abi Nandhan,Holiday
-2026-12-25,,Sai Srinivas Thutta,Holiday
-2026-12-25,,Sachin Alam,Holiday
-2026-12-25,,Harsh Prateek,Holiday
-2026-12-25,,Manisha Negi,Holiday
-2026-12-25,,Neel Patel,Holiday
-2026-12-25,,Aayuti Honawar,Holiday
-2026-12-25,,Waghraj Patil,Holiday
-2026-12-25,,Gifta Muthuraj,Holiday
-2026-12-25,,Anish Salunkhe,Holiday
-2026-12-25,,Santosh Oza,Holiday
-2026-12-25,,Vaibhav Pawar,Holiday
-2026-12-25,,Gayatri Jadhav,Holiday
-2026-12-25,,Srujan K,Holiday
-2026-12-25,,Sunny Verma,Holiday
-2026-12-25,,Jayanthi Suvarna,Holiday
-2026-12-28,,Shishir Jain,Not Punched In
-2026-12-28,,Poorvi Singh,Not Punched In
-2026-12-28,,Rohan Gaikwad,Not Punched In
-2026-12-28,,Seema Alam,Not Punched In
-2026-12-28,,Sumeet Jadhav,Not Punched In
-2026-12-28,,Justin Pinto,Leave
-2026-12-28,,Bharat Goswami,Not Punched In
-2026-12-28,,Laxman Kandhukuri,Not Punched In
-2026-12-28,,Charlotte Crasto,Leave
-2026-12-28,,Sartik Sharma,Not Punched In
-2026-12-28,,Krishna Pratap,Leave
-2026-12-28,,Abi Nandhan,Not Punched In
-2026-12-28,,Sai Srinivas Thutta,Not Punched In
-2026-12-28,,Sachin Alam,Leave
-2026-12-28,,Harsh Prateek,Leave
-2026-12-28,,Manisha Negi,Not Punched In
-2026-12-28,,Neel Patel,Not Punched In
-2026-12-28,,Aayuti Honawar,Not Punched In
-2026-12-28,,Waghraj Patil,Not Punched In
-2026-12-28,,Gifta Muthuraj,Not Punched In
-2026-12-28,,Anish Salunkhe,Not Punched In
-2026-12-28,,Santosh Oza,Not Punched In
-2026-12-28,,Vaibhav Pawar,Not Punched In
-2026-12-28,,Gayatri Jadhav,Not Punched In
-2026-12-28,,Srujan K,Not Punched In
-2026-12-28,,Sunny Verma,Not Punched In
-2026-12-28,,Jayanthi Suvarna,Not Punched In
-2026-12-29,,Shishir Jain,Not Punched In
-2026-12-29,,Poorvi Singh,Not Punched In
-2026-12-29,,Rohan Gaikwad,Not Punched In
-2026-12-29,,Seema Alam,Not Punched In
-2026-12-29,,Sumeet Jadhav,Not Punched In
-2026-12-29,,Justin Pinto,Leave
-2026-12-29,,Bharat Goswami,Not Punched In
-2026-12-29,,Laxman Kandhukuri,Not Punched In
-2026-12-29,,Charlotte Crasto,Leave
-2026-12-29,,Sartik Sharma,Not Punched In
-2026-12-29,,Krishna Pratap,Leave
-2026-12-29,,Abi Nandhan,Not Punched In
-2026-12-29,,Sai Srinivas Thutta,Not Punched In
-2026-12-29,,Sachin Alam,Leave
-2026-12-29,,Harsh Prateek,Leave
-2026-12-29,,Manisha Negi,Not Punched In
-2026-12-29,,Neel Patel,Not Punched In
-2026-12-29,,Aayuti Honawar,Not Punched In
-2026-12-29,,Waghraj Patil,Not Punched In
-2026-12-29,,Gifta Muthuraj,Not Punched In
-2026-12-29,,Anish Salunkhe,Not Punched In
-2026-12-29,,Santosh Oza,Punched In
-2026-12-29,,Vaibhav Pawar,Not Punched In
-2026-12-29,,Gayatri Jadhav,Not Punched In
-2026-12-29,,Srujan K,Not Punched In
-2026-12-29,,Sunny Verma,Not Punched In
-2026-12-29,,Jayanthi Suvarna,Not Punched In
-2026-12-30,,Shishir Jain,Not Punched In
-2026-12-30,,Poorvi Singh,Not Punched In
-2026-12-30,,Rohan Gaikwad,Not Punched In
-2026-12-30,,Seema Alam,Not Punched In
-2026-12-30,,Sumeet Jadhav,Not Punched In
-2026-12-30,,Justin Pinto,Leave
-2026-12-30,,Bharat Goswami,Not Punched In
-2026-12-30,,Laxman Kandhukuri,Not Punched In
-2026-12-30,,Charlotte Crasto,Leave
-2026-12-30,,Sartik Sharma,Not Punched In
-2026-12-30,,Krishna Pratap,Leave
-2026-12-30,,Abi Nandhan,Not Punched In
-2026-12-30,,Sai Srinivas Thutta,Not Punched In
-2026-12-30,,Sachin Alam,Leave
-2026-12-30,,Harsh Prateek,Leave
-2026-12-30,,Manisha Negi,Not Punched In
-2026-12-30,,Neel Patel,Not Punched In
-2026-12-30,,Aayuti Honawar,Not Punched In
-2026-12-30,,Waghraj Patil,Not Punched In
-2026-12-30,,Gifta Muthuraj,Not Punched In
-2026-12-30,,Anish Salunkhe,Not Punched In
-2026-12-30,,Santosh Oza,Punched In
-2026-12-30,,Vaibhav Pawar,Not Punched In
-2026-12-30,,Gayatri Jadhav,Not Punched In
-2026-12-30,,Srujan K,Not Punched In
-2026-12-30,,Sunny Verma,Not Punched In
-2026-12-30,,Jayanthi Suvarna,Not Punched In
-2026-12-31,,Shishir Jain,Not Punched In
-2026-12-31,,Poorvi Singh,Not Punched In
-2026-12-31,,Rohan Gaikwad,Not Punched In
-2026-12-31,,Seema Alam,Not Punched In
-2026-12-31,,Sumeet Jadhav,Not Punched In
-2026-12-31,,Justin Pinto,Leave
-2026-12-31,,Bharat Goswami,Not Punched In
-2026-12-31,,Laxman Kandhukuri,Not Punched In
-2026-12-31,,Charlotte Crasto,Leave
-2026-12-31,,Sartik Sharma,Not Punched In
-2026-12-31,,Krishna Pratap,Leave
-2026-12-31,,Abi Nandhan,Not Punched In
-2026-12-31,,Sai Srinivas Thutta,Not Punched In
-2026-12-31,,Sachin Alam,Leave
-2026-12-31,,Harsh Prateek,Leave
-2026-12-31,,Manisha Negi,Not Punched In
-2026-12-31,,Neel Patel,Not Punched In
-2026-12-31,,Aayuti Honawar,Not Punched In
-2026-12-31,,Waghraj Patil,Not Punched In
-2026-12-31,,Gifta Muthuraj,Not Punched In
-2026-12-31,,Anish Salunkhe,Not Punched In
-2026-12-31,,Santosh Oza,Punched In
-2026-12-31,,Vaibhav Pawar,Not Punched In
-2026-12-31,,Gayatri Jadhav,Not Punched In
-2026-12-31,,Srujan K,Not Punched In
-2026-12-31,,Sunny Verma,Not Punched In
-2026-12-31,,Jayanthi Suvarna,Not Punched In
-# exported: 2026-12-11 11:59:05
+2026-12-11,,Vaibhav Pawar,Punched In
+2026-12-11,,Gayatri Jadhav,Punched In
+2026-12-11,,Srujan K,Punched In
+2026-12-11,,Sunny Verma,Punched In
+2026-12-11,,Jayanthi Suvarna,Punched In
+# exported: 2026-12-14 07:28:53
