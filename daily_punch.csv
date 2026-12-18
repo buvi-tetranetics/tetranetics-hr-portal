@@ -4923,7 +4923,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-14,,Jayanthi Suvarna,Punched In
 2026-12-15,,Shishir Jain,Not Punched In
 2026-12-15,,Poorvi Singh,Punched In
-2026-12-15,,Rohan Gaikwad,Not Punched In
+2026-12-15,,Rohan Gaikwad,Punched In
 2026-12-15,,Seema Alam,Punched In
 2026-12-15,,Sumeet Jadhav,Punched In
 2026-12-15,,Justin Pinto,Leave
@@ -4931,7 +4931,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-15,,Laxman Kandhukuri,Punched In
 2026-12-15,,Charlotte Crasto,Leave
 2026-12-15,,Sartik Sharma,Punched In
-2026-12-15,,Krishna Pratap,Not Punched In
+2026-12-15,,Krishna Pratap,Punched In
 2026-12-15,,Abi Nandhan,Punched In
 2026-12-15,,Sai Srinivas Thutta,Punched In
 2026-12-15,,Sachin Alam,Punched In
@@ -4948,4 +4948,85 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-15,,Srujan K,Punched In
 2026-12-15,,Sunny Verma,Punched In
 2026-12-15,,Jayanthi Suvarna,Punched In
-# exported: 2026-12-18 12:07:01
+2026-12-16,,Shishir Jain,Punched In
+2026-12-16,,Poorvi Singh,Punched In
+2026-12-16,,Rohan Gaikwad,Punched In
+2026-12-16,,Seema Alam,Punched In
+2026-12-16,,Sumeet Jadhav,Punched In
+2026-12-16,,Justin Pinto,Punched In
+2026-12-16,,Bharat Goswami,Punched In
+2026-12-16,,Laxman Kandhukuri,Punched In
+2026-12-16,,Charlotte Crasto,Leave
+2026-12-16,,Sartik Sharma,Punched In
+2026-12-16,,Krishna Pratap,Punched In
+2026-12-16,,Abi Nandhan,Punched In
+2026-12-16,,Sai Srinivas Thutta,Punched In
+2026-12-16,,Sachin Alam,Punched In
+2026-12-16,,Harsh Prateek,Punched In
+2026-12-16,,Manisha Negi,Punched In
+2026-12-16,,Neel Patel,Punched In
+2026-12-16,,Aayuti Honawar,Leave
+2026-12-16,,Waghraj Patil,WFH
+2026-12-16,,Gifta Muthuraj,Punched In
+2026-12-16,,Anish Salunkhe,Punched In
+2026-12-16,,Santosh Oza,Not Punched In
+2026-12-16,,Vaibhav Pawar,Punched In
+2026-12-16,,Gayatri Jadhav,Punched In
+2026-12-16,,Srujan K,Punched In
+2026-12-16,,Sunny Verma,Punched In
+2026-12-16,,Jayanthi Suvarna,Punched In
+2026-12-17,,Shishir Jain,Punched In
+2026-12-17,,Poorvi Singh,Punched In
+2026-12-17,,Rohan Gaikwad,WFH
+2026-12-17,,Seema Alam,Punched In
+2026-12-17,,Sumeet Jadhav,Punched In
+2026-12-17,,Justin Pinto,Punched In
+2026-12-17,,Bharat Goswami,Punched In
+2026-12-17,,Laxman Kandhukuri,Punched In
+2026-12-17,,Charlotte Crasto,Leave
+2026-12-17,,Sartik Sharma,Punched In
+2026-12-17,,Krishna Pratap,Punched In
+2026-12-17,,Abi Nandhan,Punched In
+2026-12-17,,Sai Srinivas Thutta,Punched In
+2026-12-17,,Sachin Alam,Punched In
+2026-12-17,,Harsh Prateek,Punched In
+2026-12-17,,Manisha Negi,Punched In
+2026-12-17,,Neel Patel,Punched In
+2026-12-17,,Aayuti Honawar,Leave
+2026-12-17,,Waghraj Patil,WFH
+2026-12-17,,Gifta Muthuraj,Punched In
+2026-12-17,,Anish Salunkhe,Punched In
+2026-12-17,,Santosh Oza,Not Punched In
+2026-12-17,,Vaibhav Pawar,Punched In
+2026-12-17,,Gayatri Jadhav,Punched In
+2026-12-17,,Srujan K,Punched In
+2026-12-17,,Sunny Verma,Punched In
+2026-12-17,,Jayanthi Suvarna,Punched In
+2026-12-18,,Shishir Jain,Punched In
+2026-12-18,,Poorvi Singh,Punched In
+2026-12-18,,Rohan Gaikwad,Not Punched In
+2026-12-18,,Seema Alam,Punched In
+2026-12-18,,Sumeet Jadhav,Punched In
+2026-12-18,,Justin Pinto,Punched In
+2026-12-18,,Bharat Goswami,Not Punched In
+2026-12-18,,Laxman Kandhukuri,Punched In
+2026-12-18,,Charlotte Crasto,Leave
+2026-12-18,,Sartik Sharma,Punched In
+2026-12-18,,Krishna Pratap,Punched In
+2026-12-18,,Abi Nandhan,Punched In
+2026-12-18,,Sai Srinivas Thutta,Punched In
+2026-12-18,,Sachin Alam,Punched In
+2026-12-18,,Harsh Prateek,Punched In
+2026-12-18,,Manisha Negi,Not Punched In
+2026-12-18,,Neel Patel,Punched In
+2026-12-18,,Aayuti Honawar,Half-day Leave
+2026-12-18,,Waghraj Patil,WFH
+2026-12-18,,Gifta Muthuraj,Punched In
+2026-12-18,,Anish Salunkhe,Punched In
+2026-12-18,,Santosh Oza,Not Punched In
+2026-12-18,,Vaibhav Pawar,Punched In
+2026-12-18,,Gayatri Jadhav,Punched In
+2026-12-18,,Srujan K,Punched In
+2026-12-18,,Sunny Verma,Punched In
+2026-12-18,,Jayanthi Suvarna,Punched In
+# exported: 2026-12-18 12:15:15
