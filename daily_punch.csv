@@ -5041,7 +5041,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-21,,Sartik Sharma,Leave
 2026-12-21,,Krishna Pratap,Punched In
 2026-12-21,,Abi Nandhan,Punched In
-2026-12-21,,Sai Srinivas Thutta,Not Punched In
+2026-12-21,,Sai Srinivas Thutta,Leave
 2026-12-21,,Sachin Alam,Punched In
 2026-12-21,,Harsh Prateek,Punched In
 2026-12-21,,Manisha Negi,Punched In
@@ -5068,8 +5068,8 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-22,,Sartik Sharma,Leave
 2026-12-22,,Krishna Pratap,Punched In
 2026-12-22,,Abi Nandhan,Punched In
-2026-12-22,,Sai Srinivas Thutta,Not Punched In
-2026-12-22,,Sachin Alam,Not Punched In
+2026-12-22,,Sai Srinivas Thutta,Leave
+2026-12-22,,Sachin Alam,Leave
 2026-12-22,,Harsh Prateek,Punched In
 2026-12-22,,Manisha Negi,Punched In
 2026-12-22,,Neel Patel,Punched In
@@ -5095,7 +5095,7 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-23,,Sartik Sharma,Leave
 2026-12-23,,Krishna Pratap,Not Punched In
 2026-12-23,,Abi Nandhan,Not Punched In
-2026-12-23,,Sai Srinivas Thutta,Not Punched In
+2026-12-23,,Sai Srinivas Thutta,Leave
 2026-12-23,,Sachin Alam,Not Punched In
 2026-12-23,,Harsh Prateek,Not Punched In
 2026-12-23,,Manisha Negi,Punched In
@@ -5110,4 +5110,4 @@ Date,EmployeeEmail,EmployeeName,Status
 2026-12-23,,Srujan K,Not Punched In
 2026-12-23,,Sunny Verma,Not Punched In
 2026-12-23,,Jayanthi Suvarna,Punched In
-# exported: 2026-12-23 09:48:32
+# exported: 2026-12-23 10:46:02
